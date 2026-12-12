@@ -1,0 +1,16 @@
+si,alors,conditions,support,confiance,lift
+Température=haut ET Vent=moyen,Feu=oui,2,0.115,0.966,1.71
+Pluie=non ET Température=haut,Feu=oui,2,0.176,0.956,1.69
+Humidité=bas ET Pluie=non,Feu=oui,2,0.197,0.941,1.66
+Humidité=bas ET Pluie=non ET Température=haut,Feu=oui,3,0.111,0.931,1.65
+Pluie=non ET Température=moyen,Feu=oui,2,0.16,0.929,1.64
+Humidité=bas ET Température=haut,Feu=oui,2,0.18,0.917,1.62
+Humidité=moyen ET Pluie=non,Feu=oui,2,0.172,0.913,1.61
+Pluie=non ET Vent=moyen,Feu=oui,2,0.197,0.889,1.57
+Température=haut,Feu=oui,1,0.254,0.861,1.52
+Pluie=non,Feu=oui,1,0.467,0.857,1.52
+Pluie=non ET Vent=bas,Feu=oui,2,0.172,0.824,1.46
+Humidité=haut ET Pluie=oui,Feu=non,2,0.18,1.0,2.3
+Humidité=haut ET Pluie=oui ET Température=bas,Feu=non,3,0.16,1.0,2.3
+Pluie=oui ET Température=bas,Feu=non,2,0.234,0.983,2.26
+Humidité=moyen ET Pluie=oui,Feu=non,2,0.115,0.848,1.95

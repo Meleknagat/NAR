@@ -1,0 +1,17 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "nar-guard-site",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "nar-guard-site", "run", "dev"],
+      "port": 3000
+    },
+    {
+      "name": "nar-risk",
+      "runtimeExecutable": "nar-risk/.venv/Scripts/python.exe",
+      "runtimeArgs": ["-m", "streamlit", "run", "nar-risk/app.py", "--server.port", "8501", "--server.headless", "true", "--browser.gatherUsageStats", "false"],
+      "port": 8501
+    }
+  ]
+}

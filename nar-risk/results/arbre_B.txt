@@ -1,0 +1,37 @@
+|--- Pluie (mm) <= 0.05
+|   |--- Température (°C) <= 30.50
+|   |   |--- Humidité relative (%) <= 85.00
+|   |   |   |--- Humidité relative (%) <= 61.50
+|   |   |   |   |--- → FEU
+|   |   |   |--- Humidité relative (%) >  61.50
+|   |   |   |   |--- → FEU
+|   |   |--- Humidité relative (%) >  85.00
+|   |   |   |--- → pas de feu
+|   |--- Température (°C) >  30.50
+|   |   |--- Humidité relative (%) <= 75.50
+|   |   |   |--- Vent (km/h) <= 14.50
+|   |   |   |   |--- → FEU
+|   |   |   |--- Vent (km/h) >  14.50
+|   |   |   |   |--- → FEU
+|   |   |--- Humidité relative (%) >  75.50
+|   |   |   |--- Vent (km/h) <= 16.00
+|   |   |   |   |--- → FEU
+|   |   |   |--- Vent (km/h) >  16.00
+|   |   |   |   |--- → FEU
+|--- Pluie (mm) >  0.05
+|   |--- Humidité relative (%) <= 45.50
+|   |   |--- Pluie (mm) <= 0.45
+|   |   |   |--- → FEU
+|   |   |--- Pluie (mm) >  0.45
+|   |   |   |--- → FEU
+|   |--- Humidité relative (%) >  45.50
+|   |   |--- Température (°C) <= 34.50
+|   |   |   |--- Pluie (mm) <= 0.15
+|   |   |   |   |--- → pas de feu
+|   |   |   |--- Pluie (mm) >  0.15
+|   |   |   |   |--- → pas de feu
+|   |   |--- Température (°C) >  34.50
+|   |   |   |--- Humidité relative (%) <= 54.50
+|   |   |   |   |--- → FEU
+|   |   |   |--- Humidité relative (%) >  54.50
+|   |   |   |   |--- → pas de feu

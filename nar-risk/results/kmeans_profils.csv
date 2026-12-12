@@ -1,0 +1,4 @@
+profil,description,journées,Température (°C),Humidité relative (%),Vent (km/h),Pluie (mm),taux de feu (%)
+1,"Chaud, sec",126,34.6,51.1,14.7,0.4,77.0
+2,"Frais, humide",109,29.8,73.2,16.2,0.5,37.6
+3,"Frais, humide, venté, pluvieux",9,26.8,77.8,18.6,9.0,0.0

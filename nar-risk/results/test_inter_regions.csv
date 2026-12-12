@@ -1,0 +1,5 @@
+scénario,entraînement,test,exactitude,précision,rappel,F1
+A,Béjaïa,Sidi Bel-Abbès,97.5,98.7,97.5,98.1
+A,Sidi Bel-Abbès,Béjaïa,96.7,93.7,100.0,96.7
+B,Béjaïa,Sidi Bel-Abbès,73.0,88.3,67.1,76.3
+B,Sidi Bel-Abbès,Béjaïa,82.0,78.5,86.4,82.3

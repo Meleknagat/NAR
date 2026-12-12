@@ -1,0 +1,12 @@
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Données téléchargées et générées (recréées par scripts/download_data.py et run_experiments.py)
+data/raw/
+data/processed/
+
+# Divers
+.DS_Store
+.ipynb_checkpoints/
